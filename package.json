@@ -1,0 +1,10 @@
+{
+    "name": "st-ai-image",
+    "version": "2.2.0-image",
+    "private": true,
+    "type": "module",
+    "description": "SillyTavern 生图扩展（精简版：只要生图）：AI 回复自动出图、图片存酒馆服务器、图库",
+    "scripts": {
+        "test": "node --test tests/*.test.mjs"
+    }
+}
